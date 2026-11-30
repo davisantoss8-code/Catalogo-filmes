@@ -12,22 +12,26 @@ Atores:Joseph Zada, Whitney Peak, Mckenna Grace, Ralph Fiennes, Elle Fanning,
 Jesse Plemons, Kieran Culkin, Maya Hawke e Glenn Close.
 
 Data de lançamento:18/11/2026
-período em Cartaz: normalmente sai após 1 mes ou mes e meio
-Narração da sinópse:src/AUDIO/ttsmaker-file-2026-11-30-16-6-53.mp3
+período em Cartaz: Alguns meses
+Narração da sinópse:SRC/AUDIO/Audio_sinopse jogos vorazes.mp3
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 02-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Homem-Aranha: Um Novo Dia
 
-Cartaz:
-Sinopse
-Trailer:
+Cartaz:SRC/IMG/Homem aranha um novo dia poster.webp
+Sinopse:É um novo dia para Peter Parker.
+Combatendo o crime em tempo integral como Homem-Aranha em um mundo que não se lembra mais dele e lidando com a pressão de ver seus antigos amigos seguirem em frente sem sua presença,
+Peter passa por uma mudança que talvez nem ele tenha o poder de controlar.
+Mas essa transformação também pode ser a única coisa capaz de deter uma surpreendente nova ameaça à cidade e às pessoas que ele ama:
+um poderoso vilão que ninguém sequer consegue enxergar.
+Trailer:https://youtu.be/PlulyWs1kS4
 
-atores:
+atores:Tom Holland, Zendaya, Jacob Batalon, Sadie Sink, Jon Bernthal, Mark Ruffalo, 
 
-Data de lançamento:
-período em Cartaz:
-Narração da sinópse:
+Data de lançamento:29/07/2026
+período em Cartaz: Entre 3 a 4 meses em Cartaz
+Narração da sinópse:SRC/AUDIO/Audio Sinopse homem aranha.mp3
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
@@ -37,7 +41,8 @@ LANÇAMENTOS/NOVIDADES
 Vingadores doutor destino
 
 Cartaz:SRC/IMG/Vingadores doutor destino.png
-Sinópse: 
+Sinópse:Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes,
+diferente de tudo que já vivenciaram antes. 
 Trailer: 
 
 Atores: 
@@ -58,6 +63,6 @@ Trailer:https://youtu.be/uhqF8iVbumc
 Atores:Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Anya Taylor-Joy, Rebecca Ferguson, Josh Brolin, Javier Bardem e Charlotte Rampling
 
 Data de lançamento:17/12/2026
-período em Cartaz:cerca de um mes em meio por padrão
+período em Cartaz:Alguns meses
 Narração da Sinopse (Transcrever texto com IA):
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
