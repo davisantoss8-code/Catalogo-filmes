@@ -43,11 +43,11 @@ Vingadores doutor destino
 Cartaz:SRC/IMG/Vingadores doutor destino.png
 Sinópse:Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes,
 diferente de tudo que já vivenciaram antes. 
-Trailer: 
+Trailer:https://youtu.be/OCvR-nay2K0
 
 Atores: 
 
-Data de Lançamento 
+Data de Lançamento:18/12/2026 
 Período em Cartaz 
 Narração da sinópse (Transcrever texto com IA) 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
