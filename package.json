@@ -1,0 +1,26 @@
+{
+  "name": "catalogo-filmes",
+  "version": "1.0.0",
+  "description": "Catalogo de filmes utilizando tecnologia HTML e CSS para organizar os dados dos filmes em uma tabela.",
+  "keywords": [
+    "HTML",
+    "CSS",
+    "HTML-Sêmantico",
+    "tabela",
+    "filmes",
+    "lançamento",
+    "cinema",
+    "acessibilidade"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "http://github.com"
+  },
+  "license": "ISC",
+  "author": "Davi",
+  "type": "commonjs",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
