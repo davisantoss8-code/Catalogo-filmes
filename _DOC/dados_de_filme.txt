@@ -1,24 +1,30 @@
 Lançados----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 01----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+cabeçalho
 Jogos vorazes: Amanhecer na colheita
 
+main
 Cartaz:src/IMG/Jogos vorazes Amanhecer na colheita.webp 
 Sinopse:Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes,
 também conhecida como o Segundo Massacre Quaternário.
 Trailer:https://youtu.be/LEha328TNz8
 
-Atores:Joseph Zada, Whitney Peak, Mckenna Grace, Ralph Fiennes, Elle Fanning,
-Jesse Plemons, Kieran Culkin, Maya Hawke e Glenn Close.
-
 Data de lançamento:18/11/2026
 período em Cartaz: Alguns meses
 Narração da sinópse:SRC/AUDIO/Audio_sinopse jogos vorazes.mp3
+
+rodapé
+Atores:Joseph Zada, Whitney Peak, Mckenna Grace, Ralph Fiennes, Elle Fanning,
+Jesse Plemons, Kieran Culkin, Maya Hawke e Glenn Close.
+
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 02-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+cabeçalho
 Homem-Aranha: Um Novo Dia
 
+main
 Cartaz:SRC/IMG/Homem aranha um novo dia poster.webp
 Sinopse:É um novo dia para Peter Parker.
 Combatendo o crime em tempo integral como Homem-Aranha em um mundo que não se lembra mais dele e lidando com a pressão de ver seus antigos amigos seguirem em frente sem sua presença,
@@ -27,42 +33,56 @@ Mas essa transformação também pode ser a única coisa capaz de deter uma surp
 um poderoso vilão que ninguém sequer consegue enxergar.
 Trailer:https://youtu.be/PlulyWs1kS4
 
-atores:Tom Holland, Zendaya, Jacob Batalon, Sadie Sink, Jon Bernthal, Mark Ruffalo, 
-
 Data de lançamento:29/07/2026
 período em Cartaz: Entre 3 a 4 meses em Cartaz
 Narração da sinópse:SRC/AUDIO/Audio Sinopse homem aranha.mp3
+
+rodapé
+atores:Tom Holland, Zendaya, Jacob Batalon, Sadie Sink, Jon Bernthal, Mark Ruffalo
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 LANÇAMENTOS/NOVIDADES
 
 01----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+cabeçalho
 Vingadores doutor destino
 
+main
 Cartaz:SRC/IMG/Vingadores doutor destino.png
 Sinópse:Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes,
 diferente de tudo que já vivenciaram antes. 
 Trailer:https://youtu.be/OCvR-nay2K0
 
-Atores: 
+
 
 Data de Lançamento:18/12/2026 
 Período em Cartaz 
 Narração da sinópse (Transcrever texto com IA) 
+
+rodapé
+Atores:Robert Downey Jr., Chris Evans, Chris Hemsworth, Anthony Mackie, Paul Rudd, Simu Liu,
+Tom Hiddleston, Hayley Atwell, Danny Ramirez, Kathryn Newton, Pedro Pascal, Vanessa Kirby,
+Joseph Quinn, Ebon Moss-Bachrach, Patrick Stewart, Ian McKellen, James Marsden, Kelsey Grammer,
+Alan Cumming, Rebecca Romijn, Channing Tatum, Florence Pugh, Sebastian Stan, Wyatt Russell,
+David Harbour, Hannah John-Kamen, Lewis Pullman, Letitia Wright, Winston Duke,
+Tenoch Huerta Mejía, Mabel Cadena 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 02-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+cabeçalho
 Duna: Parte Três
 
+main
 Cartaz:SRC/IMG/Duna parte 3 poster.png
 Sinopse:Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, 
 enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.
 Trailer:https://youtu.be/uhqF8iVbumc
 
-Atores:Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Anya Taylor-Joy, Rebecca Ferguson, Josh Brolin, Javier Bardem e Charlotte Rampling
-
 Data de lançamento:17/12/2026
 período em Cartaz:Alguns meses
 Narração da Sinopse (Transcrever texto com IA):
+
+rodapé
+Atores:Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Anya Taylor-Joy, Rebecca Ferguson, Josh Brolin, Javier Bardem e Charlotte Rampling
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
