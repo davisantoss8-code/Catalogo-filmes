@@ -1,0 +1,90 @@
+@import url(./reset.css);
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: white;
+    color: black;
+}
+
+header,
+main
+{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+header {
+  background-color: var(--azul-escuro);
+  color: var(--branco);
+  border-bottom: 4px solid var(--vermelho-escuro);
+}
+
+header h1 {
+  font-size: 34px;
+}
+
+
+main {
+  flex: 1;
+  align-items: stretch;
+  overflow-x: auto;
+}
+
+.tabela-filmes,
+.tabela-lançamento {
+  width: 100%;
+  min-width: 1750px;
+  border-collapse: collapse;
+  margin-bottom: 32px;
+  background-color: white;
+}
+
+.tabela-filmes thead th,
+.tabela-lançamento thead th {
+  background-color: var(--azul-escuro);
+  color: var(--branco);
+  font-size: 18px;
+  text-align: center;
+  padding: 14px 10px;
+  border-bottom: 3px solid var(--vermelho-escuro);
+}
+
+.tabela-filmes td img,
+.tabela-lançamento td img {
+  display: block;
+  margin: 0 auto;
+  width: 140px;
+  height: 200px;
+  object-fit: cover;
+  border: 2px solid var(--azul-escuro);
+}
+
+.tabela-filmes td iframe,
+.tabela-lançamento td iframe {
+  display: block;
+  margin: 0 auto;
+  width: 280px;
+  height: 158px;
+  border: 2px solid black
+}
+
+.tabela-filmes td figure,
+.tabela-lançamento td figure {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.tabela-filmes td audio,
+.tabela-lançamento td audio {
+  display: block;
+  margin: 0 auto;
+  width: 230px;
+  height: 40px;
+}
